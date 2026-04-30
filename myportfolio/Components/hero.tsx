@@ -29,7 +29,7 @@ export default function Hero() {
   const activeIconData = techIcons[iconIndex];
 
   return (
-    <section className={styles.heroSection}>
+    <section id="home" className={styles.heroSection}>
       <div className={styles.backgroundGlow}></div>
 
       <div className={styles.heroTitleContainer}>

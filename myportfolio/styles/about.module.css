@@ -74,10 +74,10 @@
     }
 
     .aboutTitle{
-        font-size: 30px;
+        font-size: 25px;
     }
 
     .skillsList{
-        flex-direction: column;
+        flex-wrap: wrap;
     }
 }

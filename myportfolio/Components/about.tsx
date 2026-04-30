@@ -6,7 +6,7 @@ import { faLock } from '@fortawesome/free-solid-svg-icons';
 
 export default function About() {
   return (
-    <section className={styles.aboutSection}>
+    <section id="about" className={styles.aboutSection}>
       <motion.h1 
       initial={{ opacity: 0, y: 40 }}
       animate={{ opacity: 1, y: 0 }}

@@ -16,10 +16,11 @@ export default function Navbar() {
     <>
     <nav className={styles.navBar_desktop}>
       {/* <div className="flex justify-center gap-6 py-4"> */}
+        <a className={styles.nav_links} onClick={()=>scrollToSection('home')}>Home</a>
         <a className={styles.nav_links} onClick={()=>scrollToSection('about')}>About</a>
         <a className={styles.nav_links} onClick={()=>scrollToSection('projects')}>Projects</a>
         <a className={styles.nav_links} onClick={()=>scrollToSection('contact')}>Contact</a>
-        <a className={styles.nav_links} href="/resume.pdf">
+        <a className={styles.nav_links} href="/resume.pdf" target="_blank" rel="noopener noreferrer">
           Resume
         </a>
       {/* </div> */}
@@ -34,10 +35,11 @@ export default function Navbar() {
       <button className={styles.toggle_button_controller_close} onClick={() => setScrolled(false)}>
         <FontAwesomeIcon icon={faClose} className={styles.fa_close_nav} />
       </button>
-        <a className={styles.nav_links} onClick={()=>scrollToSection('about')}>About</a>
-        <a className={styles.nav_links} onClick={()=>scrollToSection('projects')}>Projects</a>
-        <a className={styles.nav_links} onClick={()=>scrollToSection('contact')}>Contact</a>
-        <a className={styles.nav_links} href="/resume.pdf">
+        <a className={styles.nav_links} onClick={()=> {scrollToSection('home'); setScrolled(false)}}>Home</a>
+        <a className={styles.nav_links} onClick={()=> {scrollToSection('about'); setScrolled(false)}}>About</a>
+        <a className={styles.nav_links} onClick={()=> {scrollToSection('projects'); setScrolled(false)}}>Projects</a>
+        <a className={styles.nav_links} onClick={()=> {scrollToSection('contact'); setScrolled(false)}}>Contact</a>
+        <a className={styles.nav_links} href="/resume.pdf" target="_blank" rel="noopener noreferrer">
           Resume
         </a>
       {/* </div> */}

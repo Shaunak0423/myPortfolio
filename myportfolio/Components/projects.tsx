@@ -29,7 +29,7 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section className={styles.projectSection}>
+    <section id="projects" className={styles.projectSection}>
       <div className={styles.projectSection_container}>
       <h2 className={styles.projectSection_title}>Projects</h2>
 

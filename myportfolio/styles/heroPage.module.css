@@ -53,11 +53,10 @@
     .backgroundGlow{
         width: 100%;
         height: 300px;
-        /* top: 10%; */
     }
 
     .heroTitle{
-        font-size: 30px;
+        font-size: 25px;
         font-weight: bold;
     }
 
@@ -68,7 +67,7 @@
     }
 
     .heroSection{
-        padding: 20px;
+        padding: 10px;
     }
     .heroSubtitle{
         text-align: center;

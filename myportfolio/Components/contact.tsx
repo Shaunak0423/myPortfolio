@@ -6,7 +6,7 @@ import { faLinkedin } from '@fortawesome/free-brands-svg-icons'
 
 export default function Contact() {
     return (
-        <section className={styles.contact_section}>
+        <section id="contact" className={styles.contact_section}>
             <h1 className={styles.contact_header}>Contact Me</h1>
 
             <motion.div
