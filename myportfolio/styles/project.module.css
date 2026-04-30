@@ -1,0 +1,60 @@
+.projectSection{
+    width: 100%;
+    padding: 40px 0px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.projectSection_container{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    width: 70%;
+}
+
+.projectSection_grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.project_card{
+    background: #8484b754;
+    border-radius: 10px;
+    transition: transform .3s;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.project_card:hover{
+    transform: scale(1.05);
+}
+
+.projectSection_title{
+    /* color: #2a2a2a; */
+    font-size: 35px;
+    text-align: center;
+    font-weight: bold;
+}
+
+@media only screen and (max-width:500px) {
+    .projectSection{
+        padding: 10px ;
+    }
+
+    .projectSection_container{
+        width: 100%;
+    }
+
+    .projectSection_title{
+        font-size: 25px;
+    }
+
+}

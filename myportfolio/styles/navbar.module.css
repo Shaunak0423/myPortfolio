@@ -1,0 +1,117 @@
+@keyframes blur-in {
+  from {
+    backdrop-filter: blur(0px);
+    background-color: rgba(255, 255, 255, 0);
+  }
+  to {
+    backdrop-filter: blur(8px);
+    background-color: rgba(255, 255, 255, 0);
+  }
+}
+
+.navBar_desktop{
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    padding: 30px 0px;
+    background: #e2e2db;
+    animation: blur-in linear both;
+    animation-timeline: scroll();
+    animation-range: 0px 200px;
+    align-items: center;
+}
+
+.navbar_mobile{
+    display: none;
+}
+
+.nav_links{
+    color: #ffe1e1;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.nav_links:hover{
+    color: #f3a0a0;
+    transition: 1s;
+}
+
+.toggle_button_controller{
+    display: none;
+}
+
+@media only screen and (max-width : 500px) {
+    .navBar_desktop{
+        display: none;
+    }
+
+    .toggle_button_controller{
+        display: flex;
+        width: 100%;
+        justify-content: start;    
+        padding: 10px;
+    }
+
+    .toggle_button{
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    /* Base styles that never change */
+.navbar_mobile {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    align-items: start;
+    position: absolute;
+    top: 0px;
+    width: 70%;
+    background: #e2e2db;
+    left: -100%; 
+    transition: left 0.5s ease-in-out;
+    gap: 10px;
+    height: 100vh;
+    z-index: 999;
+}
+.navbar_mobile_toogle {
+    left: 0;
+    width: 100%; 
+}
+
+    .nav_links{
+        color: #000;
+        font-size: 20px;
+        cursor: pointer;
+        transition: 1s;
+    }
+
+    .fa_close_nav{
+        color: #000;
+        font-size: 20px;
+        cursor: pointer;
+        transition: 1s;
+        padding: 0px;
+        height: 40px;
+        width: 40px;
+    }
+
+    .fa_open_nav{
+        color: #f3a0a0;
+        font-size: 20px;
+        cursor: pointer;
+        transition: 1s;
+        padding: 0px;
+         height: 40px;
+        width: 40px;
+    }
+
+    .toggle_button_controller_close{
+        display: flex;
+        justify-content: flex-start;
+    }
+}
