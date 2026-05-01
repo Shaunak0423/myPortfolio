@@ -1,3 +1,4 @@
+'use client';
 import styles from '../styles/contact.module.css'
 import { motion } from 'framer-motion'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'

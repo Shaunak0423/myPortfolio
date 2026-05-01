@@ -1,3 +1,4 @@
+'use client';
 import styles from '../styles/about.module.css';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faReact, faDocker, faNodeJs, faPython, faPostgresql } from '@fortawesome/free-brands-svg-icons';
