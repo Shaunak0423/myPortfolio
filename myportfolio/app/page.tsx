@@ -1,9 +1,9 @@
 "use client";
 import { motion } from "framer-motion";
-import Hero from "../Components/hero";
-import About from "@/Components/about";
-import Projects from "@/Components/projects";
-import Contact from "@/Components/contact";
+import Hero from "../Components/Hero";
+import About from "@/Components/About";
+import Projects from "@/Components/Projects";
+import Contact from "@/Components/Contact";
 
 export default function Home() {
   return (
